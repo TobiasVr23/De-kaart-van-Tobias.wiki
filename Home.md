@@ -1,7 +1,11 @@
 Welcome to the De-kaart-van-Tobias wiki!
 
 ![WIN_20220907_12_19_06_Pro](https://user-images.githubusercontent.com/112855854/189107000-164157fe-1bb1-4478-aa17-17377c3d8d75.jpg)
-# 
+
+# 8-9-2022
+Flexbox Froggy alle 24 niveaus's voltooid.
+CSS Battles 1 t/m 8 voltooid.
+
 # Visitekaartje
 Eerst was ik begonnen met schetsen zodat ik een beeld heb waar ik naartoe kan werken, daarna begon ik met ontwerpen.
 Ik heb mijn visite kaartje gemaakt door het originele visitekaartje aan te passen, omdat vanaf 0 beginnen nog te ver gegrepen is voor mij.
