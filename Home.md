@@ -14,3 +14,6 @@ Uitleg gekregen voor de opdracht van week 2, met mijn team afspraken gemaakt ove
 #13-9-2022
 Met css een laptop gemaakt waarop de rest van het team mee kan doorwerken.
 ![Schermopname (4)](https://user-images.githubusercontent.com/112855854/189864259-9db64781-055e-4e4a-8af5-c0bc9b36c9c3.png)
+Ook nog een toetsenbord gemaakt:
+![Schermopname (5)](https://user-images.githubusercontent.com/112855854/189879169-bc345cd8-6d85-4623-9ef8-4f8ff09b2ec6.png)
+
